@@ -43,7 +43,7 @@ class MyApp extends StatelessWidget {
                   Text("Hello 1"),
                   Text("World 1"),
                   // Image.network(imageURL),
-                  // Image.asset('assets/img1.jpg'),
+                  // Image.asset('assets/img1.jpg', width: 50),
                   Icon(Icons.airline_seat_flat),
                   ElevatedButton(
                     onPressed: () {},
